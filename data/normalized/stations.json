@@ -727,6 +727,26 @@
   "geocode_source": null
  },
  {
+  "id": 474,
+  "name": "Mr. Tire #729",
+  "address": "208 Reisterstown Road",
+  "city": "Baltimore",
+  "state": "MD",
+  "zip": "21208",
+  "phone": "(410) 484-5000",
+  "classes": [
+   "A",
+   "T",
+   "A/M Trailer"
+  ],
+  "e_inspection": true,
+  "raw_name": "MR. TIRE #729",
+  "raw_address": "208 REISTERSTOWN ROAD",
+  "lat": null,
+  "lon": null,
+  "geocode_source": null
+ },
+ {
   "id": 495,
   "name": "Norris Ford",
   "address": "901 Merritt Boulvard",
@@ -6183,7 +6203,6 @@
   "zip": "21740",
   "phone": "(301) 790-2200",
   "classes": [
-   "B",
    "C"
   ],
   "e_inspection": true,
@@ -9087,6 +9106,26 @@
   "geocode_source": null
  },
  {
+  "id": 7002,
+  "name": "Jay's Auto Service",
+  "address": "5304 dogwood road",
+  "city": "woodlawn",
+  "state": "MD",
+  "zip": "21207",
+  "phone": "(410) 747-0044",
+  "classes": [
+   "A",
+   "T",
+   "A/M Trailer"
+  ],
+  "e_inspection": true,
+  "raw_name": "JAY'S AUTO SERVICE",
+  "raw_address": "5304 dogwood road",
+  "lat": null,
+  "lon": null,
+  "geocode_source": null
+ },
+ {
   "id": 7007,
   "name": "PRINCE FREDERICK Ford",
   "address": "10 Solomon`s Island Road",
@@ -11950,26 +11989,6 @@
   "e_inspection": true,
   "raw_name": "WINEGARDNER PONTIAC GMC OF PRINCE FREDERICK",
   "raw_address": "935 SOLOMONS ISLAND ROAD",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
-  "id": 7641,
-  "name": "Executive Shell",
-  "address": "12151 Rockville Pike",
-  "city": "Rockville",
-  "state": "MD",
-  "zip": "20852",
-  "phone": "(301) 468-1897",
-  "classes": [
-   "A",
-   "T",
-   "A/M Trailer"
-  ],
-  "e_inspection": true,
-  "raw_name": "EXECUTIVE SHELL",
-  "raw_address": "12151 ROCKVILLE PIKE",
   "lat": null,
   "lon": null,
   "geocode_source": null
@@ -18307,26 +18326,6 @@
   "geocode_source": null
  },
  {
-  "id": 8832,
-  "name": "A & C Auto Center, Inc.",
-  "address": "519 Burton Street",
-  "city": "Salisbury",
-  "state": "MD",
-  "zip": "21801",
-  "phone": "(443) 944-8035",
-  "classes": [
-   "A",
-   "T",
-   "A/M Trailer"
-  ],
-  "e_inspection": true,
-  "raw_name": "A & C AUTO CENTER, INC.",
-  "raw_address": "519 BURTON STREET",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
   "id": 8833,
   "name": "All American Harley Davidson",
   "address": "8126 Old Leonardtown Road",
@@ -18402,26 +18401,6 @@
   "e_inspection": true,
   "raw_name": "INTEGRITY AUTO REPAIR CENTER",
   "raw_address": "2600 GWYNN FALLS PARKWAY",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
-  "id": 8846,
-  "name": "Apple Auto",
-  "address": "560 E. Pulaski Highway",
-  "city": "Elkton",
-  "state": "MD",
-  "zip": "21921",
-  "phone": "(410) 398-1600",
-  "classes": [
-   "A",
-   "T",
-   "A/M Trailer"
-  ],
-  "e_inspection": true,
-  "raw_name": "APPLE AUTO",
-  "raw_address": "560 E. PULASKI HIGHWAY",
   "lat": null,
   "lon": null,
   "geocode_source": null
@@ -21010,26 +20989,6 @@
   "e_inspection": true,
   "raw_name": "PREMIER AUTOWERKS LLC",
   "raw_address": "5848 URBANA PIKE",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
-  "id": 9126,
-  "name": "East Park Automotive, Inc.",
-  "address": "1 Creamery Way",
-  "city": "Emmitsburg",
-  "state": "MD",
-  "zip": "21727",
-  "phone": "(301) 447-3560",
-  "classes": [
-   "A",
-   "T",
-   "A/M Trailer"
-  ],
-  "e_inspection": true,
-  "raw_name": "EAST PARK AUTOMOTIVE, INC.",
-  "raw_address": "1 CREAMERY WAY",
   "lat": null,
   "lon": null,
   "geocode_source": null
@@ -27591,25 +27550,6 @@
   "geocode_source": null
  },
  {
-  "id": 9639,
-  "name": "Laurel Motor Sales",
-  "address": "202 Washington Blvd S",
-  "city": "Laurel",
-  "state": "MD",
-  "zip": "20707",
-  "phone": "(301) 776-6766",
-  "classes": [
-   "A",
-   "T"
-  ],
-  "e_inspection": true,
-  "raw_name": "LAUREL MOTOR SALES",
-  "raw_address": "202 Washington Blvd S",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
   "id": 9640,
   "name": "Og Automotive LLC",
   "address": "15872 Redland Road",
@@ -29524,6 +29464,25 @@
   "geocode_source": null
  },
  {
+  "id": 9756,
+  "name": "Westminster Automotive",
+  "address": "94 Carroll St",
+  "city": "Westminster",
+  "state": "MD",
+  "zip": "21157",
+  "phone": "(734) 645-4625",
+  "classes": [
+   "A",
+   "T"
+  ],
+  "e_inspection": true,
+  "raw_name": "Westminster Automotive",
+  "raw_address": "94 Carroll St",
+  "lat": null,
+  "lon": null,
+  "geocode_source": null
+ },
+ {
   "id": 9757,
   "name": "Clarksville Exxon",
   "address": "12405 Clarksville Pike",
@@ -30313,25 +30272,6 @@
   "geocode_source": null
  },
  {
-  "id": 9801,
-  "name": "Just Right Automotive",
-  "address": "8949 Mistletoe Drive",
-  "city": "Easton",
-  "state": "MD",
-  "zip": "21601",
-  "phone": "(410) 443-0834",
-  "classes": [
-   "A",
-   "T"
-  ],
-  "e_inspection": false,
-  "raw_name": "JUST RIGHT AUTOMOTIVE",
-  "raw_address": "8949 Mistletoe Drive",
-  "lat": null,
-  "lon": null,
-  "geocode_source": null
- },
- {
   "id": 9802,
   "name": "Vp Motorsports & Collision",
   "address": "4010 Southwestern Blvd.",
@@ -30420,6 +30360,43 @@
   "e_inspection": true,
   "raw_name": "Newtown auto repair llc",
   "raw_address": "19326 woodfield rd",
+  "lat": null,
+  "lon": null,
+  "geocode_source": null
+ },
+ {
+  "id": 9807,
+  "name": "Hyundai of Dundalk",
+  "address": "1000 Merritt Blvd",
+  "city": "Dundalk",
+  "state": "MD",
+  "zip": "21222",
+  "phone": "(305) 542-2277",
+  "classes": [
+   "A",
+   "T"
+  ],
+  "e_inspection": true,
+  "raw_name": "HYUNDAI OF DUNDALK",
+  "raw_address": "1000 MERRITT BLVD",
+  "lat": null,
+  "lon": null,
+  "geocode_source": null
+ },
+ {
+  "id": 9808,
+  "name": "Fox Auto Services",
+  "address": "129a Roesler Rd",
+  "city": "Glen Burnie",
+  "state": "MD",
+  "zip": "21060",
+  "phone": "(410) 304-3109",
+  "classes": [
+   "A"
+  ],
+  "e_inspection": false,
+  "raw_name": "Fox Auto Services",
+  "raw_address": "129a Roesler Rd",
   "lat": null,
   "lon": null,
   "geocode_source": null

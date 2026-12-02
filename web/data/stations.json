@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-24T19:15:01+00:00",
+ "generated_at": "2026-12-02T07:35:06+00:00",
  "source_url": "https://egov.maryland.gov/msp/msis/lookup/stations",
- "fetched_at": "2026-11-23T23:17:11+00:00",
- "count": 1520,
- "located": 1519,
+ "fetched_at": "2026-12-02T07:35:05+00:00",
+ "count": 1519,
+ "located": 1518,
  "stations": [
   {
    "id": 2,
@@ -622,6 +622,23 @@
    "e_inspection": true,
    "lat": 39.28536,
    "lon": -76.60004,
+   "approx": false
+  },
+  {
+   "id": 474,
+   "name": "Mr. Tire #729",
+   "address": "208 Reisterstown Road",
+   "city": "Baltimore",
+   "zip": "21208",
+   "phone": "(410) 484-5000",
+   "classes": [
+    "A",
+    "T",
+    "A/M Trailer"
+   ],
+   "e_inspection": true,
+   "lat": 39.36522,
+   "lon": -76.71427,
    "approx": false
   },
   {
@@ -5273,7 +5290,6 @@
    "zip": "21740",
    "phone": "(301) 790-2200",
    "classes": [
-    "B",
     "C"
    ],
    "e_inspection": true,
@@ -7746,6 +7762,23 @@
    "approx": false
   },
   {
+   "id": 7002,
+   "name": "Jay's Auto Service",
+   "address": "5304 dogwood road",
+   "city": "woodlawn",
+   "zip": "21207",
+   "phone": "(410) 747-0044",
+   "classes": [
+    "A",
+    "T",
+    "A/M Trailer"
+   ],
+   "e_inspection": true,
+   "lat": 39.30558,
+   "lon": -76.71201,
+   "approx": false
+  },
+  {
    "id": 7007,
    "name": "PRINCE FREDERICK Ford",
    "address": "10 Solomon`s Island Road",
@@ -10186,23 +10219,6 @@
    "lat": 38.5577,
    "lon": -76.59766,
    "approx": false
-  },
-  {
-   "id": 7641,
-   "name": "Executive Shell",
-   "address": "12151 Rockville Pike",
-   "city": "Rockville",
-   "zip": "20852",
-   "phone": "(301) 468-1897",
-   "classes": [
-    "A",
-    "T",
-    "A/M Trailer"
-   ],
-   "e_inspection": true,
-   "lat": 39.05151,
-   "lon": -77.12397,
-   "approx": true
   },
   {
    "id": 7648,
@@ -15592,23 +15608,6 @@
    "approx": true
   },
   {
-   "id": 8832,
-   "name": "A & C Auto Center, Inc.",
-   "address": "519 Burton Street",
-   "city": "Salisbury",
-   "zip": "21801",
-   "phone": "(443) 944-8035",
-   "classes": [
-    "A",
-    "T",
-    "A/M Trailer"
-   ],
-   "e_inspection": true,
-   "lat": 38.36824,
-   "lon": -75.60508,
-   "approx": false
-  },
-  {
    "id": 8833,
    "name": "All American Harley Davidson",
    "address": "8126 Old Leonardtown Road",
@@ -15674,23 +15673,6 @@
    "e_inspection": true,
    "lat": 39.3155,
    "lon": -76.65975,
-   "approx": false
-  },
-  {
-   "id": 8846,
-   "name": "Apple Auto",
-   "address": "560 E. Pulaski Highway",
-   "city": "Elkton",
-   "zip": "21921",
-   "phone": "(410) 398-1600",
-   "classes": [
-    "A",
-    "T",
-    "A/M Trailer"
-   ],
-   "e_inspection": true,
-   "lat": 39.5994,
-   "lon": -75.80892,
    "approx": false
   },
   {
@@ -17892,23 +17874,6 @@
    "e_inspection": true,
    "lat": 39.39433,
    "lon": -77.40659,
-   "approx": false
-  },
-  {
-   "id": 9126,
-   "name": "East Park Automotive, Inc.",
-   "address": "1 Creamery Way",
-   "city": "Emmitsburg",
-   "zip": "21727",
-   "phone": "(301) 447-3560",
-   "classes": [
-    "A",
-    "T",
-    "A/M Trailer"
-   ],
-   "e_inspection": true,
-   "lat": 39.69896,
-   "lon": -77.31864,
    "approx": false
   },
   {
@@ -23490,22 +23455,6 @@
    "approx": false
   },
   {
-   "id": 9639,
-   "name": "Laurel Motor Sales",
-   "address": "202 Washington Blvd S",
-   "city": "Laurel",
-   "zip": "20707",
-   "phone": "(301) 776-6766",
-   "classes": [
-    "A",
-    "T"
-   ],
-   "e_inspection": true,
-   "lat": 39.10274,
-   "lon": -76.84491,
-   "approx": false
-  },
-  {
    "id": 9640,
    "name": "Og Automotive LLC",
    "address": "15872 Redland Road",
@@ -25114,6 +25063,22 @@
    "approx": false
   },
   {
+   "id": 9756,
+   "name": "Westminster Automotive",
+   "address": "94 Carroll St",
+   "city": "Westminster",
+   "zip": "21157",
+   "phone": "(734) 645-4625",
+   "classes": [
+    "A",
+    "T"
+   ],
+   "e_inspection": true,
+   "lat": 39.58038,
+   "lon": -76.99313,
+   "approx": false
+  },
+  {
    "id": 9757,
    "name": "Clarksville Exxon",
    "address": "12405 Clarksville Pike",
@@ -25777,22 +25742,6 @@
    "approx": false
   },
   {
-   "id": 9801,
-   "name": "Just Right Automotive",
-   "address": "8949 Mistletoe Drive",
-   "city": "Easton",
-   "zip": "21601",
-   "phone": "(410) 443-0834",
-   "classes": [
-    "A",
-    "T"
-   ],
-   "e_inspection": false,
-   "lat": 38.79448,
-   "lon": -76.07886,
-   "approx": false
-  },
-  {
    "id": 9802,
    "name": "Vp Motorsports & Collision",
    "address": "4010 Southwestern Blvd.",
@@ -25868,6 +25817,37 @@
    "e_inspection": true,
    "lat": 39.17282,
    "lon": -77.15237,
+   "approx": false
+  },
+  {
+   "id": 9807,
+   "name": "Hyundai of Dundalk",
+   "address": "1000 Merritt Blvd",
+   "city": "Dundalk",
+   "zip": "21222",
+   "phone": "(305) 542-2277",
+   "classes": [
+    "A",
+    "T"
+   ],
+   "e_inspection": true,
+   "lat": 39.28413,
+   "lon": -76.50663,
+   "approx": false
+  },
+  {
+   "id": 9808,
+   "name": "Fox Auto Services",
+   "address": "129a Roesler Rd",
+   "city": "Glen Burnie",
+   "zip": "21060",
+   "phone": "(410) 304-3109",
+   "classes": [
+    "A"
+   ],
+   "e_inspection": false,
+   "lat": 39.17656,
+   "lon": -76.6132,
    "approx": false
   }
  ]

@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-23T23:17:11+00:00",
+ "fetched_at": "2026-12-02T07:35:05+00:00",
  "source": "https://egov.maryland.gov/msp/msis/api/Stations/PublicStationSearch",
- "count": 1520,
+ "count": 1519,
  "records": [
   {
    "stationNumber": 2,
@@ -396,6 +396,17 @@
    "state": "Maryland",
    "zipCode": "21202",
    "phone": "(410)6854298",
+   "types": "A, A/M Trailer, T",
+   "eInspections": true
+  },
+  {
+   "stationNumber": 474,
+   "tradingName": "MR. TIRE #729",
+   "address": "208 REISTERSTOWN ROAD",
+   "city": "BALTIMORE",
+   "state": "Maryland",
+   "zipCode": "21208",
+   "phone": "(410)4845000",
    "types": "A, A/M Trailer, T",
    "eInspections": true
   },
@@ -3366,7 +3377,7 @@
    "state": "Maryland",
    "zipCode": "21740",
    "phone": "(301)7902200",
-   "types": "B, C",
+   "types": "C",
    "eInspections": true
   },
   {
@@ -4943,6 +4954,17 @@
    "eInspections": true
   },
   {
+   "stationNumber": 7002,
+   "tradingName": "JAY'S AUTO SERVICE",
+   "address": "5304 dogwood road",
+   "city": "woodlawn",
+   "state": "Maryland",
+   "zipCode": "21207",
+   "phone": "410-747-0044",
+   "types": "A, A/M Trailer, T",
+   "eInspections": true
+  },
+  {
    "stationNumber": 7007,
    "tradingName": "PRINCE FREDERICK Ford",
    "address": "10 SOLOMON`S ISLAND ROAD",
@@ -6505,17 +6527,6 @@
    "eInspections": true
   },
   {
-   "stationNumber": 7641,
-   "tradingName": "EXECUTIVE SHELL",
-   "address": "12151 ROCKVILLE PIKE",
-   "city": "ROCKVILLE",
-   "state": "Maryland",
-   "zipCode": "20852",
-   "phone": "(301)4681897",
-   "types": "A, A/M Trailer, T",
-   "eInspections": true
-  },
-  {
    "stationNumber": 7648,
    "tradingName": "EURO-TECH",
    "address": "5937 BELAIR ROAD",
@@ -6808,7 +6819,7 @@
    "city": "CLARKSVILLE",
    "state": "Maryland",
    "zipCode": "21029",
-   "phone": "(443) 535-1075",
+   "phone": "443-535-1075",
    "types": "A, A/M Trailer, T",
    "eInspections": true
   },
@@ -9981,17 +9992,6 @@
    "eInspections": true
   },
   {
-   "stationNumber": 8832,
-   "tradingName": "A & C AUTO CENTER, INC.",
-   "address": "519 BURTON STREET",
-   "city": "SALISBURY",
-   "state": "Maryland",
-   "zipCode": "21801",
-   "phone": "(443) 944-8035",
-   "types": "A, A/M Trailer, T",
-   "eInspections": true
-  },
-  {
    "stationNumber": 8833,
    "tradingName": "ALL AMERICAN HARLEY DAVIDSON",
    "address": "8126 OLD LEONARDTOWN ROAD",
@@ -10032,17 +10032,6 @@
    "state": "Maryland",
    "zipCode": "21216",
    "phone": "(410) 947-4727",
-   "types": "A, A/M Trailer, T",
-   "eInspections": true
-  },
-  {
-   "stationNumber": 8846,
-   "tradingName": "APPLE AUTO",
-   "address": "560 E. PULASKI HIGHWAY",
-   "city": "ELKTON",
-   "state": "Maryland",
-   "zipCode": "21921",
-   "phone": "(410) 398-1600",
    "types": "A, A/M Trailer, T",
    "eInspections": true
   },
@@ -11462,17 +11451,6 @@
    "state": "Maryland",
    "zipCode": "21704",
    "phone": "(240) 651-0024",
-   "types": "A, A/M Trailer, T",
-   "eInspections": true
-  },
-  {
-   "stationNumber": 9126,
-   "tradingName": "EAST PARK AUTOMOTIVE, INC.",
-   "address": "1 CREAMERY WAY",
-   "city": "EMMITSBURG",
-   "state": "Maryland",
-   "zipCode": "21727",
-   "phone": "(301) 447-3560",
    "types": "A, A/M Trailer, T",
    "eInspections": true
   },
@@ -15063,17 +15041,6 @@
    "eInspections": true
   },
   {
-   "stationNumber": 9639,
-   "tradingName": "LAUREL MOTOR SALES",
-   "address": "202 Washington Blvd S",
-   "city": "LAUREL",
-   "state": "Maryland",
-   "zipCode": "20707",
-   "phone": "(301) 776-6766",
-   "types": "A, T",
-   "eInspections": true
-  },
-  {
    "stationNumber": 9640,
    "tradingName": "OG AUTOMOTIVE LLC",
    "address": "15872 Redland Road",
@@ -16196,6 +16163,17 @@
    "eInspections": true
   },
   {
+   "stationNumber": 9756,
+   "tradingName": "Westminster Automotive",
+   "address": "94 Carroll St",
+   "city": "Westminster",
+   "state": "Maryland",
+   "zipCode": "21157",
+   "phone": "734-645-4625",
+   "types": "A, T",
+   "eInspections": true
+  },
+  {
    "stationNumber": 9757,
    "tradingName": "Clarksville Exxon",
    "address": "12405 Clarksville Pike",
@@ -16658,17 +16636,6 @@
    "eInspections": true
   },
   {
-   "stationNumber": 9801,
-   "tradingName": "JUST RIGHT AUTOMOTIVE",
-   "address": "8949 Mistletoe Drive",
-   "city": "EASTON",
-   "state": "Maryland",
-   "zipCode": "21601",
-   "phone": "410-443-0834",
-   "types": "T, A",
-   "eInspections": false
-  },
-  {
    "stationNumber": 9802,
    "tradingName": "VP MOTORSPORTS & COLLISION",
    "address": "4010 Southwestern Blvd.",
@@ -16722,6 +16689,28 @@
    "phone": "301-840-8555",
    "types": "A",
    "eInspections": true
+  },
+  {
+   "stationNumber": 9807,
+   "tradingName": "HYUNDAI OF DUNDALK",
+   "address": "1000 MERRITT BLVD",
+   "city": "DUNDALK",
+   "state": "Maryland",
+   "zipCode": "21222",
+   "phone": "305-542-2277",
+   "types": "A, T",
+   "eInspections": true
+  },
+  {
+   "stationNumber": 9808,
+   "tradingName": "Fox Auto Services",
+   "address": "129a Roesler Rd",
+   "city": "Glen Burnie",
+   "state": "Maryland",
+   "zipCode": "21060",
+   "phone": "410-304-3109",
+   "types": "A",
+   "eInspections": false
   }
  ]
 }
